@@ -1,0 +1,4 @@
+.navbar .nav-link.active {
+  /* Captura: resalta el link activo */
+  font-weight: 600;
+}
